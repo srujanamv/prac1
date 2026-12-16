@@ -26,7 +26,7 @@ pipeline {
 
     post {
         success {
-            echo 'SUCCESS: CI Pipeline completed successfully!'
+            echo 'SUCCESS: CI Pipeline completed successfully!!'
         }
         failure {
             echo 'FAILURE: Pipeline failed. Check build logs.'
